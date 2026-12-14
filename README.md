@@ -14,6 +14,9 @@ This project involves the development and implementation of MapReduce algorithms
 ## Instructions
 1. Clone the repository.
    ```bash
-   git clone https://github.com/yourusername/mapreduce-research-project.git
-## Rquirements
+   git clone https://github.com/yousaf-360/map-reduce-research-papers-analysis.git
+   ```
+2. Open `main.ipynb` and run the cells in a Hadoop MapReduce environment.
+
+## Requirements
 - MapReduce Hadoop Environment
